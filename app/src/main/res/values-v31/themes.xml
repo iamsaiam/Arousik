@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Arousik" parent="Base.Theme.Arousik">
+        <item name="android:windowSplashScreenBackground">@color/amethyst_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>

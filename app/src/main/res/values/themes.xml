@@ -1,0 +1,34 @@
+<resources>
+    <style name="Base.Theme.Arousik" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/amethyst_primary</item>
+        <item name="colorOnPrimary">@color/amethyst_background</item>
+        <item name="colorPrimaryContainer">@color/amethyst_container</item>
+        <item name="colorOnPrimaryContainer">@color/amethyst_primary_light</item>
+        <item name="colorSecondary">@color/amethyst_primary_light</item>
+        <item name="colorOnSecondary">@color/amethyst_background</item>
+        <item name="colorSecondaryContainer">@color/amethyst_surface_variant</item>
+        <item name="colorOnSecondaryContainer">@color/amethyst_text_primary</item>
+        <item name="colorTertiary">@color/amethyst_primary_deep</item>
+        <item name="colorOnTertiary">@color/amethyst_background</item>
+        <item name="colorTertiaryContainer">@color/amethyst_container</item>
+        <item name="colorOnTertiaryContainer">@color/amethyst_primary_light</item>
+        <item name="colorSurface">@color/amethyst_surface</item>
+        <item name="colorOnSurface">@color/amethyst_text_primary</item>
+        <item name="colorSurfaceVariant">@color/amethyst_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/amethyst_text_secondary</item>
+        <item name="colorOutline">@color/amethyst_outline</item>
+        <item name="colorOnBackground">@color/amethyst_text_primary</item>
+        <item name="colorError">@color/amethyst_error</item>
+        <item name="colorOnError">@color/amethyst_background</item>
+        <item name="colorErrorContainer">@color/amethyst_error_container</item>
+        <item name="colorOnErrorContainer">@color/amethyst_on_error_container</item>
+        <item name="colorAccent">@color/amethyst_primary</item>
+        <item name="android:colorAccent">@color/amethyst_primary</item>
+        <item name="android:colorBackground">@color/amethyst_background</item>
+        <item name="android:windowBackground">@color/amethyst_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.Arousik" parent="Base.Theme.Arousik" />
+</resources>
